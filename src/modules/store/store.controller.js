@@ -1,5 +1,5 @@
 import Store from "../../models/Store.model.js";
-import User from "../../models/User.model.js";
+import User from "../../models/user.model.js";
 import { StoreFeedBack } from "../../models/StoreFeedback.model.js";
 import { StoreOrders } from "../../models/StoreOrder.model.js";
 import StoreProduct from "../../models/StoreProduct.model.js";
